@@ -1,0 +1,3 @@
+Divisi Administrasi Akademik
+Divisi Teknologi Informasi
+2022
